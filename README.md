@@ -1,20 +1,21 @@
-### Hi, I'm nicksctf 👋
+### Hi, I'm Nick 👋
 
-I play CTFs and build tooling that helps AI agents solve them **safely**: inside the
-challenge scope, with methods shared and flags never leaked.
+**Senior Security Engineer, London.** I build detections and defensive tooling, and I practise
+on the offensive side (CTFs) so I know how attackers actually work. Looking for detection
+engineering roles.
 
-**Focus areas:** forensics · cryptography · steganography · OSINT · web · agentic CTF tooling
+**Focus areas:** detection engineering · ATT&CK mapping · SOC triage automation · forensics · CTFs
 
 #### Public work
 
 | Project | What it is |
 |---------|------------|
-| [ai-soc-triage](https://github.com/nicksctf-art/ai-soc-triage) | *Built with Claude Code.* **Defense.** ATT&CK-mapped log detections plus a prompt-injection-guarded Claude summary. Rules own the verdict, the LLM only explains. Threat model included, 22 tests. |
-| [scope-guard](https://github.com/nicksctf-art/scope-guard) | *Built with Claude Code.* **Authorized-testing guardrail.** Deny-by-default scope enforcer with per-tool flag allowlists and a tamper-evident audit log for AI-driven recon tooling. 69 tests, including 39 bypass cases found in two AI-assisted peer reviews. |
-| [cybercup-2026-ctf-skills](https://github.com/nicksctf-art/cybercup-2026-ctf-skills) | *Built with Claude Code.* Nine CTF solver playbooks (Claude-skill format) plus a self-learning loop. Lessons are recorded and synced back, and a tested scrubber blocks flags, keys and tokens from ever being committed. 38 tests, CI on every push. |
+| [ai-soc-triage](https://github.com/nicksctf-art/ai-soc-triage) | **Detection.** ATT&CK-mapped log detections with time-windowed brute-force logic, Sigma rules and Sysmon / Windows event parsing. Rules own the verdict; an optional LLM summary only explains, guarded against prompt injection. Threat model and tests included. |
+| [scope-guard](https://github.com/nicksctf-art/scope-guard) | **Guardrail.** Deny-by-default scope enforcer with per-tool flag allowlists and a tamper-evident audit log for authorized, AI-assisted security testing. Bypass cases are covered by regression tests. |
+| [cybercup-2026-ctf-skills](https://github.com/nicksctf-art/cybercup-2026-ctf-skills) | **Attacker-mindset practice.** CTF solver playbooks (forensics, crypto, stego, OSINT, web) with a self-learning loop and a tested scrubber that stops flags, keys and tokens being committed. |
 
-#### Security practice
-- **Authorized targets only:** CTF-provided infrastructure and lab machines in scope.
+#### How I work
+- **Authorized targets only:** CTF-provided infrastructure and lab machines.
 - **Methods, not answers:** no flags or writeups for live events.
-- **Fail closed:** the secret/flag scrubber refuses to run outside a git repo, and renamed files can't dodge it.
-- **Test the guardrails:** reproducible suites, and AI-assisted peer review of the security-critical code.
+- **Fail closed, and test the guardrails.**
+- I use Claude Code as a development aid and review everything it writes.
